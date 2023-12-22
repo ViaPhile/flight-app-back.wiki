@@ -6,7 +6,9 @@
                             "AND role.CD_TYPE_FIN_MANDAT = 1 " +
                             "AND role.CD_ETAT_ENREG = 1 " +
                             "AND (role.DT_FIN_MANDAT = '9999-12-31' " +
-                            "OR role.DT_DEBUT_MANDAT = role.DT_FIN_MANDAT) " +
+                            "OR role.DT_DEBUT_MANDA
+[equivalence_FEE65493B260D1DE37477A4E40AF7DBF.pdf](https://github.com/ViaPhile/flight-app-back/files/13752289/equivalence_FEE65493B260D1DE37477A4E40AF7DBF.pdf)
+T = role.DT_FIN_MANDAT) " +
                             "AND job.cd_prr_acv = 'PRIN' " +
                             "INNER JOIN TCPR131 contract ON contract.NO_IDEN_CONT_PRIM = role.NO_IDEN_CONT_PRIM " +
                             "AND contract.CD_ETA_CTR_PMR = 'ACTI' " +
